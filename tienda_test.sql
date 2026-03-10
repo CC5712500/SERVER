@@ -27,3 +27,4 @@ VALUES(1, 'Zuleyma', 'zule@gmail.com', '2025-03-22');
 
 INSERT INTO clientes(id, nombre, email, fecha_registro)
 VALUES(2, 'Michelle', 'michelle12@gmail.com', '2024-04-22');
+.
